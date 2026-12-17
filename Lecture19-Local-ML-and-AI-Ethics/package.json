@@ -1,0 +1,18 @@
+{
+  "dependencies": {
+    "ml-knn": "^3.0.0",
+    "ml-regression-simple-linear": "^3.0.1"
+  },
+  "name": "lecture19-local-ml-and-ai-ethics",
+  "version": "1.0.0",
+  "description": "",
+  "main": "01-ml-demo.js",
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
