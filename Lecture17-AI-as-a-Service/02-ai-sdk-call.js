@@ -12,6 +12,14 @@ const model = process.env.AI_MODEL || "gemini-3.1-flash-lite";
 const prompt = "Explain what an API is in two simple sentences.";
 
 async function main() {
+  if (!apiKey) {
+    console.log("PRACTICE MODE: No API key found. SDK call is not executed.");
+    console.log("SDK setup:", "new GoogleGenAI({ apiKey: '<hidden>' })");
+    console.log("SDK call:", `ai.models.generateContent({ model: '${model}', contents: '<prompt>' })`);
+    console.log("Example reply: An API is a set of rules that lets applications communicate.");
+    return;
+  }
+
   try {
     const ai = new GoogleGenAI({ apiKey });
     const response = await ai.models.generateContent({ model, contents: prompt });

@@ -2,7 +2,7 @@
 
 ## Task 1 — Prompt badlein (practice mode)
 
-`01-ai-rest-call.js` ki copy bana kar `prompt` ko `"Give me 3 short tips to learn Node.js."` karein aur practice mode mein chalayen. Output mein `Body` wali line mein naya prompt dikhna chahiye. Screenshot submit karein.
+`01-ai-rest-call.js` ki copy bana kar `prompt` ko `"Give me 3 short tips to learn Node.js."` karein aur API key ke baghair practice mode mein chalayen. Output mein `Body` wali line mein naya prompt dikhna chahiye. Screenshot submit karein.
 
 ## Task 2 — Request builder function
 

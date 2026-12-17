@@ -21,6 +21,15 @@ const body = {
 };
 
 async function main() {
+  if (!apiKey) {
+    console.log("PRACTICE MODE: No API key found. Nothing is sent to the internet.");
+    console.log("POST", url);
+    console.log("Headers:", { "Content-Type": "application/json", "x-goog-api-key": "<hidden>" });
+    console.log("Body:", JSON.stringify(body));
+    console.log("Example reply: An API is a set of rules that lets applications communicate.");
+    return;
+  }
+
   try {
     const response = await fetch(url, {
       method: "POST",
